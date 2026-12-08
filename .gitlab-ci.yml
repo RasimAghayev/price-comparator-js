@@ -1,8 +1,1 @@
-﻿stages:
-  - verify
-
-verify:
-  stage: verify
-  script:
-    - echo "Running verification for price-comparator-js"
-    - exit 0
+stages:   - verify  verify:   stage: verify   script:     - echo "Running verification for price-comparator-js"     - exit 0
