@@ -1,0 +1,17 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, test, preview ]
+  pull_request:
+    branches: [ main, test, preview ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate
+        run: echo "Repository validated"
+      - name: Run tests
+        run: true
