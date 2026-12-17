@@ -12,7 +12,7 @@ Open an issue using the feature template with the problem, proposed solution, al
 
 ## How to Submit a Pull Request
 
-- Branch naming: `phase-<n>/<topic>`.
+- Branch naming: `<type>/<issue>-<slug>`, cut from `test` (for example `feat/21-price-filter` or `fix/22-currency-rounding`). `<type>` is one of `feat`, `fix`, `chore`, `docs`, `test`, `refactor`, `perf`, `ci`, `build`, `style`, `security`, `sync`; the `branch-flow-guard` check enforces it.
 - All feature/issue PRs open into `test`; promotion is `test -> preview -> main`.
 - Use Conventional Commits, one logical change per commit.
 - Run verification locally before opening a PR (for example `make verify` where a Makefile exists, otherwise the stack test command used by CI) and never use `--no-verify`.
